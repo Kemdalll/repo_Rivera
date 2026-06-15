@@ -26,10 +26,6 @@ vif(rlm1)
 library(nortest)
 ad.test(rlm1$residuals)
 
-#### Grafico Q-Q Normal
-qqnorm(residuals(rlm1))
-qqline(residuals(rlm1))
-
 #Valor individual
 predict(rlm1, data.frame(Cartones = 20, Distancia = 30),
         level = 0.95,interval = "prediction")
